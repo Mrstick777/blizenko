@@ -1,13 +1,319 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Близенько — мережа магазинів біля дому</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://jsdelivr.net">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+
 </head>
 <body>
-    <div></div>
+
+    <div class="shapka">
+        <div class="container d-flex align-items-center justify-content-between">
+            <div class="kontakty-verkh">
+                <strong>0 800 201 800</strong><br>
+                <span>info@blyzenko.ua</span>
+            </div>
+
+            <a href="#gazeta" class="oval-btn d-none d-md-inline-block">Акційна газета</a>
+
+            <div class="logo-blok text-center">
+                <span class="pidpys-logo">ПРОДУКТИ</span>
+                <div class="logo-nazva">близенько</div>
+            </div>
+
+            <a href="#magazyny" class="oval-btn d-none d-md-inline-block">Найближчий магазин</a>
+
+            <!-- Випадаюче меню Bootstrap (Dropdown) -->
+            <div class="dropdown">
+                <button class="menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                    МЕНЮ
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end shadow">
+                    <li><a class="dropdown-item" href="#pro-merezhu">Про мережу «Близенько»</a></li>
+                    <li><a class="dropdown-item" href="#gazeta">Акційна газета</a></li>
+                    <li><a class="dropdown-item" href="#gazeta">Власна випічка</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#magazyny">Магазини у м. Сторожинець</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="girlyanda">
+        <span class="lampochka chervona"></span>
+        <span class="lampochka zhovta"></span>
+        <span class="lampochka synia"></span>
+        <span class="lampochka zelena"></span>
+        <span class="lampochka chervona"></span>
+        <span class="lampochka zhovta"></span>
+        <span class="lampochka synia"></span>
+        <span class="lampochka zelena"></span>
+        <span class="lampochka chervona"></span>
+        <span class="lampochka zhovta"></span>
+    </div>
+
+    <div class="container mt-3">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                
+                <!-- Слайд 1 -->
+                <div class="swiper-slide">
+                    <div class="banner-akciya">
+                        <div class="banner-tekst">
+                            <h2>КУПУЙТЕ КАВУ</h2>
+                            <p class="pidzagolovok">та отримуйте МАКАРОНС</p>
+                            <p class="brend">ТМ "Нонпарель" всього за 13 грн!</p>
+                        </div>
+                        <div class="kulka-cina">
+                            <span class="za">за</span>
+                            <span class="chyslo">13</span>
+                            <span class="grn">грн</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Слайд 2 -->
+                <div class="swiper-slide">
+                    <div class="banner-akciya zhovtyy-banner">
+                        <div class="banner-tekst">
+                            <h2>АКЦІЯ 2 = 1</h2>
+                            <p class="pidzagolovok">Два товари за ціною одного</p>
+                            <p class="brend">Шукайте спеціальні цінники на полицях!</p>
+                        </div>
+                        <div class="kulka-cina">
+                            <span class="za">акція</span>
+                            <span class="chyslo">2=1</span>
+                            <span class="grn">вигідно</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Слайд 3 -->
+                <div class="swiper-slide">
+                    <div class="banner-akciya temno-zelenyy">
+                        <div class="banner-tekst">
+                            <h2>СВІЖА ВИПІЧКА</h2>
+                            <p class="pidzagolovok">Гарячі круасани та хот-доги</p>
+                            <p class="brend">Щодня прямо з печі у кожному маркеті</p>
+                        </div>
+                        <div class="kulka-cina">
+                            <span class="za">від</span>
+                            <span class="chyslo">30</span>
+                            <span class="grn">грн</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+
+    <div id="pro-merezhu" class="sekciya">
+        <div class="container">
+            <h2>Мережа магазинів «Близенько»</h2>
+            <p class="opys">
+                Одна з найбільших мереж продуктового ритейлу на заході України, що налічує 
+                <strong>понад 290 магазинів</strong> і входить до складу <strong>BERTA group</strong>.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="blok-perevagy h-100">
+                        <h3>290+</h3>
+                        <p>магазинів у західних областях України</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="blok-perevagy h-100">
+                        <h3>Щодня свіже</h3>
+                        <p>овочі, фрукти, молочна продукція та м'ясо</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="blok-perevagy h-100">
+                        <h3>Поруч з вами</h3>
+                        <p>зручні покупки по дорозі додому без великих черг</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="gazeta" class="sekciya sira">
+        <div class="container">
+            <h2>Каталог пропозицій</h2>
+
+            <ul class="nav nav-pills justify-content-center mb-4" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-akcii" type="button">
+                        Акційна газета
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-vypichka" type="button">
+                        Власна випічка та кава
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-stravy" type="button">
+                        Готові страви «Розмаїж»
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content">
+                <!-- Вкладка 1 -->
+                <div class="tab-pane fade show active" id="tab-akcii">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">АКЦІЯ 2=1</span>
+                                <h4>Печиво макаронс ТМ «Нонпарель»</h4>
+                                <p>Ніжний десерт зі смаком малини, фісташки або шоколаду до вашої кави.</p>
+                                <p class="cina">13.00 грн</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ЗНИЖКА -35%</span>
+                                <h4>Свіжі мандарини</h4>
+                                <p>Соковиті та солодкі цитрусові для святкового настрою щодня.</p>
+                                <p class="cina">49.90 грн / кг</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ВИГІДНО</span>
+                                <h4>Молоко ультрапастеризоване</h4>
+                                <p>Натуральне фермерське молоко 2.5% жирності у зручній упаковці.</p>
+                                <p class="cina">34.50 грн</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вкладка 2 -->
+                <div class="tab-pane fade" id="tab-vypichka">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ГАРЯЧЕ</span>
+                                <h4>Круасан з шоколадом</h4>
+                                <p>Хрустке листкове тісто з ніжною шоколадною начинкою прямо з печі.</p>
+                                <p class="cina">30.00 грн</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ХІТ</span>
+                                <h4>Французький хот-дог</h4>
+                                <p>Підсмажена булочка, соковита сосиска та фірмові соуси на вибір.</p>
+                                <p class="cina">55.00 грн</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">100% АРАБІКА</span>
+                                <h4>Кава Американо або Лате</h4>
+                                <p>Свіжообсмажена ароматна кава з собою у фірмовому стаканчику.</p>
+                                <p class="cina">від 35.00 грн</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Вкладка 3 -->
+                <div class="tab-pane fade" id="tab-stravy">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ТМ «РОЗМАЇЖ»</span>
+                                <h4>Салат «Олів'є» домашній</h4>
+                                <p>Приготований за класичним рецептом зі свіжих відварених овочів.</p>
+                                <p class="cina">28.00 грн / 100 г</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ТМ «РОЗМАЇЖ»</span>
+                                <h4>Котлета по-київськи</h4>
+                                <p>Соковите куряче філе з вершковим маслом та зеленню у хрусткій паніровці.</p>
+                                <p class="cina">42.00 грн / шт</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="kartka h-100">
+                                <span class="mitka">ТМ «РОЗМАЇЖ»</span>
+                                <h4>Млинці з сиром та родзинками</h4>
+                                <p>Ніжні домашні млинці з солодким кисломолочним сиром.</p>
+                                <p class="cina">36.00 грн / порція</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="magazyny" class="sekciya">
+        <div class="container">
+            <h2>Наші магазини у м. Сторожинець</h2>
+            <div class="table-responsive">
+                <table class="table table-hover tablycya">
+                    <thead>
+                        <tr>
+                            <th>Адреса магазину</th>
+                            <th>Графік роботи</th>
+                            <th>Особливості</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>вул. Юрія Федьковича, 18</strong></td>
+                            <td>08:00 – 22:00 (щодня)</td>
+                            <td>Власна випічка, кава з собою</td>
+                        </tr>
+                        <tr>
+                            <td><strong>вул. Чаплигіна, 55</strong></td>
+                            <td>08:00 – 22:00 (щодня)</td>
+                            <td>Зручне паркування, свіжі продукти</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="nyz">
+        <div class="container">
+            <p class="mb-1"><strong>Близенько</strong> — мережа продуктових маркетів (BERTA group)</p>
+            <p class="mb-0">Гаряча лінія: 0 800 201 800 | info@blyzenko.ua</p>
+        </div>
+    </div>
+
+    <div class="vidzhet-zvyazku">
+        <div class="ikonky-soc">
+            <a href="https://t.me" target="_blank" class="krug-btn telegram" title="Написати в Telegram">TG</a>
+            <a href="#viber" class="krug-btn viber" title="Написати у Viber">VB</a>
+        </div>
+
+        <div class="nyzhniy-ryad">
+            <a href="#magazyny" class="btn-dzvinok">Замовити<br>дзвінок</a>
+            <div class="plashka-dopomoga">
+                <span class="lichylnyk">1</span>
+                Ми на зв'язку<br>та готові допомогти!
+            </div>
+        </div>
+    </div>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="https://jsdelivr.net"></script>
+    <script src="script.js"></script>
 </body>
 </html>

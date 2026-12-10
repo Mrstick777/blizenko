@@ -1,0 +1,583 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    color: #2b2b2b;
+    background-color: #fafafa;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.shapka {
+    background-color: #ffffff;
+    padding: 16px 0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 90;
+}
+
+.shapka .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.kontakty-verkh {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #444444;
+}
+
+.kontakty-verkh strong {
+    font-size: 15px;
+    color: #1f1f1f;
+}
+
+.oval-btn {
+    border: 1px solid #dcdcdc;
+    border-radius: 30px;
+    padding: 10px 24px;
+    text-decoration: none;
+    color: #222222;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
+
+.oval-btn:hover {
+    border-color: #6eb420;
+    background-color: #f2fae9;
+    color: #5a9c18;
+}
+
+.logo-blok {
+    text-align: center;
+}
+
+.pidpys-logo {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3.5px;
+    color: #6eb420;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.logo-nazva {
+    font-size: 34px;
+    font-weight: 800;
+    color: #6eb420;
+    line-height: 1;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.menu-btn {
+    background-color: #222222;
+    color: #ffffff;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.menu-btn:hover {
+    background-color: #6eb420;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 46px;
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 16px;
+    padding: 10px;
+    list-style: none;
+    width: 240px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    z-index: 50;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 10px 14px;
+    text-decoration: none;
+    color: #222222;
+    font-size: 14px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f0f8e8;
+    color: #5a9c18;
+}
+
+.dropdown-divider {
+    border: 0;
+    border-top: 1px solid #eeeeee;
+    margin: 6px 0;
+}
+
+.girlyanda {
+    border-top: 2px solid #555555;
+    display: flex;
+    justify-content: space-around;
+    padding: 0 50px;
+    margin-bottom: 18px;
+}
+
+.lampochka {
+    width: 14px;
+    height: 18px;
+    border-radius: 50%;
+    margin-top: -2px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.chervona { 
+    background-color: #ff4d4d; 
+}
+
+.zhovta { 
+    background-color: #ffd11a; 
+}
+
+.synia { 
+    background-color: #3399ff; 
+}
+
+.zelena { 
+    background-color: #66cc33; 
+}
+
+
+.swiper {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.swiper-wrapper {
+    display: flex;
+    gap: 22px;
+}
+
+.swiper-slide {
+    flex: 1;
+    min-width: 0;
+}
+
+.banner-akciya {
+    background: linear-gradient(135deg, #77c224 0%, #589c12 100%);
+    border-radius: 26px;
+    padding: 35px 35px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 220px;
+    box-shadow: 0 8px 20px rgba(110, 180, 32, 0.25);
+}
+
+.zhovtyy-banner {
+    background: linear-gradient(135deg, #ffcf26 0%, #f5a800 100%);
+    color: #222222;
+    box-shadow: 0 8px 20px rgba(245, 184, 0, 0.25);
+}
+
+.temno-zelenyy {
+    display: none;
+}
+
+.banner-tekst h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+}
+
+.pidzagolovok {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.brend {
+    font-size: 13px;
+    opacity: 0.9;
+    margin: 8px 0 0 0;
+}
+
+.kulka-cina {
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    color: #222222;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    transform: rotate(-8deg);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+}
+
+.kulka-cina .za,
+.kulka-cina .grn {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.kulka-cina .chyslo {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    background-color: #ffffff;
+    color: #6eb420;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    transition: 0.2s;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background-color: #6eb420;
+    color: #ffffff;
+}
+
+.swiper-button-prev { 
+    left: 12px; 
+}
+.swiper-button-next { 
+    right: 12px; 
+}
+.swiper-button-prev::after { 
+    content: "<"; 
+}
+.swiper-button-next::after { 
+    content: ">"; 
+}
+
+
+
+.sekciya {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.sira {
+    background-color: #f4f7f2;
+}
+
+.sekciya h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #4f8f12;
+    margin: 0 0 15px 0;
+}
+
+.opys {
+    font-size: 16px;
+    color: #555555;
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    line-height: 1.6;
+}
+
+.row {
+    display: flex;
+    gap: 24px;
+}
+
+.col-md-4 {
+    flex: 1;
+}
+
+.blok-perevagy {
+    background-color: #f8faf6;
+    border-top: 4px solid #6eb420;
+    padding: 30px 22px;
+    border-radius: 18px;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease;
+}
+
+.blok-perevagy:hover {
+    transform: translateY(-5px);
+}
+
+.blok-perevagy h3 {
+    color: #5a9c18;
+    font-size: 26px;
+    margin: 0 0 10px 0;
+}
+
+
+
+.nav-pills {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    gap: 12px;
+}
+
+.nav-link {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 30px;
+    padding: 11px 24px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333333;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+    border-color: #6eb420;
+    color: #6eb420;
+}
+
+.nav-link.active {
+    background-color: #6eb420;
+    border-color: #6eb420;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(110, 180, 32, 0.3);
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+}
+
+.kartka {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: left;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.25s ease;
+}
+
+.kartka:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: #6eb420;
+}
+
+.kartka h4 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+    color: #1f1f1f;
+}
+
+.kartka p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.5;
+}
+
+.mitka {
+    background-color: #ffd100;
+    color: #222222;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.cina {
+    font-weight: 800;
+    color: #5a9c18 !important;
+    font-size: 18px !important;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+
+
+
+.tablycya {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    text-align: left;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.tablycya th {
+    background-color: #6eb420;
+    color: #ffffff;
+    padding: 15px 18px;
+    font-size: 15px;
+}
+
+.tablycya td {
+    padding: 15px 18px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+}
+
+.tablycya tr:hover td {
+    background-color: #f7fbf3;
+}
+
+
+
+
+.nyz {
+    background-color: #1e1e1e;
+    color: #bbbbbb;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.nyz strong {
+    color: #ffffff;
+}
+
+
+
+
+.vidzhet-zvyazku {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    text-align: right;
+    z-index: 100;
+}
+
+.krug-btn {
+    display: block;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    border-radius: 50%;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    text-decoration: none;
+    margin-left: auto;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.krug-btn:hover {
+    transform: scale(1.08);
+}
+
+.telegram { 
+    background-color: #2aabee; 
+}
+
+.viber { 
+    background-color: #7360f2; 
+}
+
+.nyzhniy-ryad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-dzvinok {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    background-color: #8bc34a;
+    color: #1b3306;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.2s;
+}
+
+.btn-dzvinok:hover {
+    background-color: #7cb342;
+}
+
+.plashka-dopomoga {
+    position: relative;
+    background-color: #8bc34a;
+    color: #1b3306;
+    padding: 12px 20px;
+    border-radius: 18px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    line-height: 1.3;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.lichylnyk {
+    position: absolute;
+    top: -10px;
+    right: 6px;
+    background-color: #ef5350;
+    color: #ffffff;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+}
